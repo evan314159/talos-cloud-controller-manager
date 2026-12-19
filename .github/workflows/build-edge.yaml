@@ -3,13 +3,15 @@ name: Build edge
 on:
   push:
     branches:
-      - main
+      - pqc-talos-api-ci
     paths:
       - "go.mod"
       - "go.sum"
       - "cmd/**"
       - "pkg/**"
       - "Dockerfile"
+
+  workflow_dispatch:
 
 jobs:
   build-publish:
